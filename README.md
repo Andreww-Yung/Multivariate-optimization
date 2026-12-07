@@ -23,9 +23,9 @@ $$\mathrm{RSS}(\beta) = \sum_{i=1}^{n} \left(y_i - f(x_i; \beta)\right)^2$$
 
 ```text
 .
-├── nonlinreg.csv          # Input dataset (predictor in col 1, response in col 2)
-├── optimizer_study.R      # Model, derivatives, optimizers, benchmark table, and bootstrap
-└── README.md              # Project documentation
+├── nonlinreg.csv                    # Input dataset (predictor in col 1, response in col 2)
+├── Multivariate_Optimization.R      # Model, derivatives, optimizers, benchmark table, and bootstrap
+└── README.md                        # Project documentation
 ```
 
 ## Requirements & Usage
